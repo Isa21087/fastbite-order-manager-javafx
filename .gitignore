@@ -1,0 +1,10 @@
+# Maven build output
+target/
+
+# IDE local configuration
+.idea/
+*.iml
+.vscode/
+
+# macOS
+.DS_Store
